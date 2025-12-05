@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vendors</title>
+    <link rel="stylesheet" href="../assets/css/admin.css" />
+  </head>
+  <body>
+    <section id="vendors">
+      <div class="flex justify-between items-center mb-6">
+        <h2 class="text-3xl font-bold">Vendor Management</h2>
+        <button
+          class="bg-blue-500 text-white px-6 py-2 rounded-lg hover:bg-blue-600"
+        >
+          <i class="fas fa-plus mr-2"></i> Approve Vendor
+        </button>
+      </div>
+
+      <div class="bg-white rounded-lg shadow">
+        <div class="p-4 border-b flex gap-4">
+          <input
+            type="text"
+            placeholder="Search vendors..."
+            class="flex-1 px-4 py-2 border rounded-lg"
+          />
+          <select class="px-4 py-2 border rounded-lg">
+            <option>All Categories</option>
+            <option>Food</option>
+            <option>Grocery</option>
+            <option>Venue</option>
+          </select>
+          <select class="px-4 py-2 border rounded-lg">
+            <option>All Status</option>
+            <option>Active</option>
+            <option>Pending</option>
+            <option>Blocked</option>
+          </select>
+        </div>
+
+        <table class="w-full table-hover">
+          <thead class="bg-gray-50">
+            <tr>
+              <th class="text-left p-4">Vendor ID</th>
+              <th class="text-left p-4">Business Name</th>
+              <th class="text-left p-4">Category</th>
+              <th class="text-left p-4">Deposit</th>
+              <th class="text-left p-4">Orders</th>
+              <th class="text-left p-4">Commission Due</th>
+              <th class="text-left p-4">Status</th>
+              <th class="text-left p-4">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b">
+              <td class="p-4">#V001</td>
+              <td class="p-4">Domino's Pizza</td>
+              <td class="p-4">Food</td>
+              <td class="p-4">₹50,000</td>
+              <td class="p-4">234</td>
+              <td class="p-4">₹12,300</td>
+              <td class="p-4">
+                <span
+                  class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm"
+                  >Active</span
+                >
+              </td>
+              <td class="p-4">
+                <button class="text-blue-500 hover:text-blue-700 mr-2">
+                  <i class="fas fa-eye"></i>
+                </button>
+                <button class="text-yellow-500 hover:text-yellow-700 mr-2">
+                  <i class="fas fa-edit"></i>
+                </button>
+                <button class="text-red-500 hover:text-red-700">
+                  <i class="fas fa-ban"></i>
+                </button>
+              </td>
+            </tr>
+            <tr class="border-b">
+              <td class="p-4">#V002</td>
+              <td class="p-4">Fresh Mart Grocery</td>
+              <td class="p-4">Grocery</td>
+              <td class="p-4">₹30,000</td>
+              <td class="p-4">189</td>
+              <td class="p-4">₹8,950</td>
+              <td class="p-4">
+                <span
+                  class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm"
+                  >Active</span
+                >
+              </td>
+              <td class="p-4">
+                <button class="text-blue-500 hover:text-blue-700 mr-2">
+                  <i class="fas fa-eye"></i>
+                </button>
+                <button class="text-yellow-500 hover:text-yellow-700 mr-2">
+                  <i class="fas fa-edit"></i>
+                </button>
+                <button class="text-red-500 hover:text-red-700">
+                  <i class="fas fa-ban"></i>
+                </button>
+              </td>
+            </tr>
+            <tr class="border-b">
+              <td class="p-4">#V003</td>
+              <td class="p-4">Grand Event Hall</td>
+              <td class="p-4">Venue</td>
+              <td class="p-4">₹100,000</td>
+              <td class="p-4">45</td>
+              <td class="p-4">₹45,000</td>
+              <td class="p-4">
+                <span
+                  class="bg-yellow-100 text-yellow-600 px-3 py-1 rounded-full text-sm"
+                  >Pending</span
+                >
+              </td>
+              <td class="p-4">
+                <button class="text-green-500 hover:text-green-700 mr-2">
+                  <i class="fas fa-check"></i>
+                </button>
+                <button class="text-red-500 hover:text-red-700">
+                  <i class="fas fa-times"></i>
+                </button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="p-4 flex justify-between items-center border-t">
+          <p class="text-gray-600">Showing 1-10 of 152 vendors</p>
+          <div class="flex gap-2">
+            <button class="px-4 py-2 border rounded hover:bg-gray-100">
+              Previous
+            </button>
+            <button class="px-4 py-2 bg-blue-500 text-white rounded">1</button>
+            <button class="px-4 py-2 border rounded hover:bg-gray-100">
+              2
+            </button>
+            <button class="px-4 py-2 border rounded hover:bg-gray-100">
+              Next
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script src="../assets/js/admin.js"></script>
+  </body>
+</html>

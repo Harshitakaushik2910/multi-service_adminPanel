@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multi-Service Admin Panel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./assets/css/admin.css" />
+  </head>
+  <body class="bg-gray-100">
+    <div class="flex h-screen overflow-hidden">
+      <!-- Sidebar -->
+      <aside
+        class="w-64 bg-gradient-to-b from-blue-600 to-blue-800 text-white flex-shrink-0 overflow-y-auto"
+      >
+        <div class="p-6">
+          <h1 class="text-2xl font-bold">Admin Panel</h1>
+          <p class="text-sm text-blue-200">Multi-Service Marketplace</p>
+        </div>
+        <nav class="px-4 pb-6">
+          <ul class="sidebar-menu space-y-2">
+            <li
+              class="rounded cursor-pointer p-3 bg-white bg-opacity-20"
+              data-section="dashboard"
+            >
+              <i class="fas fa-tachometer-alt mr-3"></i> Dashboard
+            </li>
+            <li class="rounded cursor-pointer p-3" data-section="customers">
+              <i class="fas fa-users mr-3"></i> Customers
+            </li>
+            <li class="rounded cursor-pointer p-3" data-section="vendors">
+              <i class="fas fa-store mr-3"></i> Vendors
+            </li>
+            <li class="rounded cursor-pointer p-3" data-section="riders">
+              <i class="fas fa-motorcycle mr-3"></i> Riders
+            </li>
+            <li class="rounded cursor-pointer p-3" data-section="orders">
+              <i class="fas fa-shopping-cart mr-3"></i> Orders
+            </li>
+            <li class="rounded cursor-pointer p-3" data-section="bookings">
+              <i class="fas fa-calendar-check mr-3"></i> Event Bookings
+            </li>
+            <li class="rounded cursor-pointer p-3" data-section="deposits">
+              <i class="fas fa-piggy-bank mr-3"></i> Deposits
+            </li>
+            <li class="rounded cursor-pointer p-3" data-section="commission">
+              <i class="fas fa-percent mr-3"></i> Commission
+            </li>
+            <li class="rounded cursor-pointer p-3" data-section="refunds">
+              <i class="fas fa-undo mr-3"></i> Refunds
+            </li>
+            <li class="rounded cursor-pointer p-3" data-section="disputes">
+              <i class="fas fa-exclamation-triangle mr-3"></i> Disputes
+            </li>
+            <li class="rounded cursor-pointer p-3" data-section="analytics">
+              <i class="fas fa-chart-line mr-3"></i> Analytics
+            </li>
+            <li class="rounded cursor-pointer p-3" data-section="settings">
+              <i class="fas fa-cog mr-3"></i> Settings
+            </li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="flex-1 overflow-y-auto">
+        <!-- Header -->
+        <header
+          class="bg-white shadow-sm p-4 flex justify-between items-center"
+        >
+          <div class="flex items-center space-x-4">
+            <input
+              type="text"
+              placeholder="Search anything..."
+              class="px-4 py-2 border rounded-lg w-96"
+            />
+          </div>
+          <div class="flex items-center space-x-4">
+            <button class="relative">
+              <i class="fas fa-bell text-gray-600 text-xl"></i>
+              <span
+                class="absolute -top-1 -right-1 bg-red-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center"
+                >5</span
+              >
+            </button>
+            <div class="flex items-center space-x-2">
+              <img
+                src="https://ui-avatars.com/api/?name=Admin&background=0D8ABC&color=fff"
+                class="w-10 h-10 rounded-full"
+              />
+              <span class="font-semibold">Admin</span>
+            </div>
+          </div>
+        </header>
+
+        <!-- Content Container -->
+        <div id="content-container" class="p-6">
+          <!-- Sections will be loaded here dynamically -->
+        </div>
+      </main>
+    </div>
+
+    <script src="./assets/js/admin.js"></script>
+  </body>
+</html>

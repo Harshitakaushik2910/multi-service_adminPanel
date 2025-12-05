@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/admin.css" />
+    <script src="../vendors/chart.min.js"></script>
+  </head>
+  <body>
+    <section id="dashboard">
+      <h2 class="text-3xl font-bold mb-6">Dashboard Overview</h2>
+
+      <!-- Stats Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+        <div class="stat-card bg-white rounded-lg shadow p-6">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-gray-500 text-sm">Total Orders</p>
+              <h3 class="text-3xl font-bold">2,456</h3>
+              <p class="text-green-500 text-sm mt-2">↑ 12% from last month</p>
+            </div>
+            <div class="bg-blue-100 p-4 rounded-full">
+              <i class="fas fa-shopping-cart text-blue-600 text-2xl"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-card bg-white rounded-lg shadow p-6">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-gray-500 text-sm">Active Vendors</p>
+              <h3 class="text-3xl font-bold">152</h3>
+              <p class="text-green-500 text-sm mt-2">↑ 5 new this week</p>
+            </div>
+            <div class="bg-green-100 p-4 rounded-full">
+              <i class="fas fa-store text-green-600 text-2xl"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-card bg-white rounded-lg shadow p-6">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-gray-500 text-sm">Total Revenue</p>
+              <h3 class="text-3xl font-bold">₹4.5L</h3>
+              <p class="text-green-500 text-sm mt-2">↑ 18% this month</p>
+            </div>
+            <div class="bg-yellow-100 p-4 rounded-full">
+              <i class="fas fa-rupee-sign text-yellow-600 text-2xl"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-card bg-white rounded-lg shadow p-6">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-gray-500 text-sm">Active Riders</p>
+              <h3 class="text-3xl font-bold">89</h3>
+              <p class="text-blue-500 text-sm mt-2">68 online now</p>
+            </div>
+            <div class="bg-purple-100 p-4 rounded-full">
+              <i class="fas fa-motorcycle text-purple-600 text-2xl"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent Activity -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-white rounded-lg shadow p-6">
+          <h3 class="text-xl font-bold mb-4">Recent Orders</h3>
+          <div class="space-y-4">
+            <div class="flex items-center justify-between border-b pb-3">
+              <div>
+                <p class="font-semibold">Order #12345</p>
+                <p class="text-sm text-gray-500">Food - ₹450</p>
+              </div>
+              <span
+                class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm"
+                >Delivered</span
+              >
+            </div>
+            <div class="flex items-center justify-between border-b pb-3">
+              <div>
+                <p class="font-semibold">Order #12344</p>
+                <p class="text-sm text-gray-500">Grocery - ₹1,200</p>
+              </div>
+              <span
+                class="bg-yellow-100 text-yellow-600 px-3 py-1 rounded-full text-sm"
+                >In Transit</span
+              >
+            </div>
+            <div class="flex items-center justify-between">
+              <div>
+                <p class="font-semibold">Order #12343</p>
+                <p class="text-sm text-gray-500">Venue - ₹15,000</p>
+              </div>
+              <span
+                class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm"
+                >Confirmed</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow p-6">
+          <h3 class="text-xl font-bold mb-4">Pending Approvals</h3>
+          <div class="space-y-4">
+            <div class="flex items-center justify-between border-b pb-3">
+              <div>
+                <p class="font-semibold">Vendor: Fresh Mart</p>
+                <p class="text-sm text-gray-500">Deposit: ₹10,000</p>
+              </div>
+              <button
+                class="bg-blue-500 text-white px-4 py-1 rounded hover:bg-blue-600"
+              >
+                Approve
+              </button>
+            </div>
+            <div class="flex items-center justify-between border-b pb-3">
+              <div>
+                <p class="font-semibold">Rider: Rahul Kumar</p>
+                <p class="text-sm text-gray-500">Deposit: ₹2,000</p>
+              </div>
+              <button
+                class="bg-blue-500 text-white px-4 py-1 rounded hover:bg-blue-600"
+              >
+                Approve
+              </button>
+            </div>
+            <div class="flex items-center justify-between">
+              <div>
+                <p class="font-semibold">Refund: Order #12300</p>
+                <p class="text-sm text-gray-500">Amount: ₹890</p>
+              </div>
+              <button
+                class="bg-green-500 text-white px-4 py-1 rounded hover:bg-green-600"
+              >
+                Process
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script src="../assets/js/admin.js"></script>
+  </body>
+</html>

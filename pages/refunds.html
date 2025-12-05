@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <section id="refunds">
+      <h2 class="text-3xl font-bold mb-6">Refund Management</h2>
+
+      <div class="bg-white rounded-lg shadow">
+        <div class="p-4 border-b flex gap-4">
+          <input
+            type="text"
+            placeholder="Search by Order ID..."
+            class="flex-1 px-4 py-2 border rounded-lg"
+          />
+          <select class="px-4 py-2 border rounded-lg">
+            <option>All Status</option>
+            <option>Pending</option>
+            <option>Approved</option>
+            <option>Rejected</option>
+            <option>Completed</option>
+          </select>
+        </div>
+
+        <table class="w-full table-hover">
+          <thead class="bg-gray-50">
+            <tr>
+              <th class="text-left p-4">Refund ID</th>
+              <th class="text-left p-4">Order ID</th>
+              <th class="text-left p-4">Customer</th>
+              <th class="text-left p-4">Vendor</th>
+              <th class="text-left p-4">Amount</th>
+              <th class="text-left p-4">Reason</th>
+              <th class="text-left p-4">Request Date</th>
+              <th class="text-left p-4">Status</th>
+              <th class="text-left p-4">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b">
+              <td class="p-4">#REF001</td>
+              <td class="p-4">#ORD12300</td>
+              <td class="p-4">Amit Sharma</td>
+              <td class="p-4">Fresh Mart</td>
+              <td class="p-4">₹890</td>
+              <td class="p-4">Order not delivered</td>
+              <td class="p-4">Dec 03, 2024</td>
+              <td class="p-4">
+                <span
+                  class="bg-yellow-100 text-yellow-600 px-3 py-1 rounded-full text-sm"
+                  >Pending</span
+                >
+              </td>
+              <td class="p-4">
+                <button class="text-green-500 hover:text-green-700 mr-2">
+                  <i class="fas fa-check"></i>
+                </button>
+                <button class="text-red-500 hover:text-red-700">
+                  <i class="fas fa-times"></i>
+                </button>
+              </td>
+            </tr>
+            <tr class="border-b">
+              <td class="p-4">#REF002</td>
+              <td class="p-4">#ORD12280</td>
+              <td class="p-4">Priya Verma</td>
+              <td class="p-4">Domino's Pizza</td>
+              <td class="p-4">₹650</td>
+              <td class="p-4">Wrong item delivered</td>
+              <td class="p-4">Dec 02, 2024</td>
+              <td class="p-4">
+                <span
+                  class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm"
+                  >Completed</span
+                >
+              </td>
+              <td class="p-4">
+                <button class="text-blue-500 hover:text-blue-700">
+                  <i class="fas fa-eye"></i>
+                </button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="p-4 flex justify-between items-center border-t">
+          <p class="text-gray-600">Showing 1-10 of 78 refunds</p>
+          <div class="flex gap-2">
+            <button class="px-4 py-2 border rounded hover:bg-gray-100">
+              Previous
+            </button>
+            <button class="px-4 py-2 bg-blue-500 text-white rounded">1</button>
+            <button class="px-4 py-2 border rounded hover:bg-gray-100">
+              Next
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script src="../assets/js/admin.js"></script>
+  </body>
+</html>
